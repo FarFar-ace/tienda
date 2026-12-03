@@ -2,4 +2,4 @@ Enlace del Trabajo https://docs.google.com/document/d/100FED9XffpqR5ympgqFHxGUKe
 
 Enlace de los Videos: Parte 1:
 
-parte 2:
+parte 2:https://youtu.be/N6DxNhJbwGk
